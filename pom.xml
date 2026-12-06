@@ -81,9 +81,9 @@
 	</build>
 <distributionManagement>
     <repository>
-        <id>central</id>
-        <name>a0nymgefaiwwu-artifactory-primary-0-releases</name>
-        <url>https://edshopdpt8.jfrog.io/artifactory/libs-release-local</url>
+        <id>jfrog-lab01</id>
+        <name>lab01-libs-release-local</name>
+        <url>https://trial34i9wr.jfrog.io//artifactory/lab01-libs-release-local</url>
     </repository>
 </distributionManagement> 
 
