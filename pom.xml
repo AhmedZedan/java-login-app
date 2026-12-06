@@ -17,6 +17,10 @@
 
 	<properties>
 		<java.version>11</java.version>
+		<java.version>11</java.version>
+    		<sonar.organization>ahmedzedan</sonar.organization>
+    		<sonar.projectKey>AhmedZedan_java-login-app</sonar.projectKey>
+    		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 	</properties>
 
 	<dependencies>
